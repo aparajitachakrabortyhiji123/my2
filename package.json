@@ -1,0 +1,16 @@
+{
+  "name": "travel-planner",
+  "version": "1.0.0",
+  "description": "Travel Planner Web Application using Node.js and Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "author": "Aparajita Chakraborty",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.22.1",
+    "nodemailer": "^8.0.1"
+  }
+}
